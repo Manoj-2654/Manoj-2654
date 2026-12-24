@@ -63,25 +63,13 @@ An AI-powered debugging and investigation tool.
 
 ---
 
-## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Manoj-2654&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manoj-2654&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📈 Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Manoj-2654&theme=tokyo-night&hide_border=true)
-
----
 
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Manoj--2654-181717?style=for-the-badge&logo=github)](https://github.com/Manoj-2654)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manoj-y-4b9747356/)
 
 ---
 
