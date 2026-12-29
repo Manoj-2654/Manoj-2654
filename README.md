@@ -80,7 +80,7 @@ A robotics project focused on autonomous maze navigation and robot movement.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Manoj--2654-181717?style=for-the-badge&logo=github)](https://github.com/Manoj-2654)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manoj-y-4b9747356/)
 
 ---
 
