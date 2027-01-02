@@ -68,11 +68,13 @@ A full-stack food delivery application featuring separate user and admin interfa
 
 [📂 View Repository](https://github.com/Manoj-2654/Food-Delivery)
 
-### 🤖 Maze Solving Robot
+### 📊 E-Commerce Intelligence
 
-A robotics project focused on autonomous maze navigation and robot movement.
+An end-to-end data analytics project involving data exploration, cleaning, customer segmentation, SQL-based business analysis and interactive Power BI dashboards.
 
-[📂 View Repository](https://github.com/Manoj-2654/Maze_solving_robot)
+**Tech Stack:** Python, Pandas, NumPy, MySQL, SQL, Power BI
+
+[📂 View Repository](https://github.com/Manoj-2654/E-Commerce-Intelligence)
 
 ---
 
